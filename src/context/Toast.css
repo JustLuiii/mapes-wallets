@@ -1,0 +1,13 @@
+.toast-zone {
+  position: fixed; bottom: 1.25rem; left: 50%; transform: translateX(-50%); z-index: 80;
+  display: grid; gap: .5rem; width: min(420px, 92vw);
+}
+.toast {
+  background: var(--black); color: var(--white); padding: .85rem 1.1rem; border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  animation: toastIn .3s var(--ease), toastOut .3s ease-in 2.7s forwards;
+}
+.toast a, .toast button { color: inherit; text-decoration: underline; background: none; border: 0; padding: 0; font: inherit; }
+.toast-warn { background: var(--warn); }
+@keyframes toastIn { from { opacity: 0; transform: translateY(12px); } }
+@keyframes toastOut { to { opacity: 0; transform: translateY(12px); } }
